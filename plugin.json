@@ -1,0 +1,17 @@
+{
+  "name": "Corpseplicator",
+  "manufacturer": "Corpsesoniq",
+  "version": "1.2.1",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Cbeq",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/corpseplicator-arm32.so",
+  "file64": "VST/corpseplicator-arm64.so",
+  "description": "Corpseplicator: a gain / tone / mix effect for the MPC. Describe your plugin here.",
+  "author": "Corpsesoniq",
+  "url": "",
+  "license": "MIT"
+}

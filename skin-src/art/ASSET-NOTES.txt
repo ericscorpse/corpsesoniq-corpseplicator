@@ -1,0 +1,40 @@
+Corpseplicator - where the artwork came from
+============================================
+
+All source images are Eric's (Corpsesoniq), generated with Google Gemini. Google's terms
+state it claims no ownership of generated content and permit commercial use, so these ship
+under this project's MIT licence. Note that Google may generate similar images for others,
+so none of this is exclusive - which costs nothing here, since MIT grants everyone copying
+rights anyway. Gemini output also carries an invisible SynthID watermark.
+
+plate_factory.png
+    The 1280x628 panel, which is exactly the MPC's screen, so nothing is scaled. An engraved
+    skeleton assembly line - bodies coming off a conveyor in pairs, which is what the plugin
+    does to a signal.
+
+    Used exactly as it arrives. The title and the control captions are drawn on it by Eric,
+    not by make_skin.py, so the build adds no lettering of its own.
+
+knob.png
+    One 128x128 knob with its pointer already at the rest position. The film strip is this
+    image rotated clockwise across its 280-degree sweep: a real knob's whole body turns and
+    only the lighting stays put, so rotating everything is correct. The surround is
+    transparent, so nothing clips at the corners.
+
+button_on.png / button_off.png
+    The two rocker states, 84x64, used at native size. Stacked into a two-frame strip with
+    OFF first, matching the parameter's 0.
+
+stomp_on.jpg / stomp_off.jpg
+    The footswitch, 65x65. These arrive opaque and square, so make_skin.py cuts each to a
+    circle - dropped straight onto the plate the corners read as a black box around the
+    switch - and scales them to 110 px. They survive the upscale because they are smooth
+    brushed metal with no fine detail to lose; at native size the switch would be a dot on a
+    1280-wide screen.
+
+The three jewels are drawn from scratch by make_skin.py.
+
+No font is shipped, and none is rendered at build time either: every caption on this panel is
+already part of plate_factory.png.
+
+No third-party code is in this project at all - see LICENSE.
