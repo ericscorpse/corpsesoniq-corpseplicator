@@ -91,6 +91,21 @@ a normal one, and a feedback loop decaying to silence is where they breed.
 **The sweep.** Set once per block and smoothed, rather than per sample. The clock-dependent
 filters are recomputed with it, which is the expensive part and does not need audio rate.
 
+## Which download to take
+
+The release page carries three zips, and which one you want depends on how you install.
+
+| Zip | For |
+|---|---|
+| `corpseplicator-X.Y.Z-mpc.zip` | **Hand-copying on MPC OS 3.10.1 or later.** Unpacks straight to `Corpsesoniq - VST - Corpseplicator/`. Copy that folder into `VST2 Plugins` at the root of a drive, with Preferences > Enhancements > External Plugin Support on. Holds both the 32- and 64-bit builds, so it works on either generation. |
+| `Corpseplicator-X.Y.Z-mpc-armv7.zip` | **Gen1 devices** (Force, MPC Live / Live II, One, X, Key 61) via `install.sh` over SSH, or an installer such as the Plugin Manager. |
+| `Corpseplicator-X.Y.Z-mpc-aarch64.zip` | **Gen2 devices**, same way. |
+
+The two per-CPU zips are installer packages, not drop-in folders: the folder the MPC reads is
+one level down, at `portable/Corpsesoniq - VST - Corpseplicator/`. Copying the top-level
+folder into `VST2 Plugins` will not work - it has no `plugin.json` at its root, so the MPC
+scans it and finds nothing. Hand-copying is easier from the first zip.
+
 ## Building it yourself
 
 The plugin needs Akai's MPC Plugin Builder SDK. Drop `src/` into a plugin folder, build with
